@@ -2,6 +2,7 @@ from modules.functions import get_todos, write_todos
 import time
 
 now = time.strftime("%b %d, %Y %H:%M:%S")
+print("Actual time: ")
 print(f"Current time: {now}")
 
 ### Multiline strings. You can add multiple lines to a string without the \n. Practical!
