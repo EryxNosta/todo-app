@@ -5,9 +5,7 @@ def get_todos(filepath="files/subfiles/todos.txt"):
     # This code will open the file and read the content and close the file automatically
     with open(filepath) as file:
         todos = file.readlines()
-    return filepath
-
-print(help(get_todos))
+    return todos
 
 def write_todos(todos_arg, filepath="files/subfiles/todos.txt"):
     with open(filepath, 'w') as file:
